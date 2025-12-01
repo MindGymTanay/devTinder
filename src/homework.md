@@ -1,0 +1,10 @@
+-create Repository
+-Initialize the repository
+-node_modules, package.json, package-lock.json
+-Install express
+-create a server
+-listen to ports 7777
+-write request handlers for /test /hello
+-Install nodemon and update scripts inside package.json
+-diffrence between caret and tilde (^ and ~)
+-what is the use of "-g" while npm install is
